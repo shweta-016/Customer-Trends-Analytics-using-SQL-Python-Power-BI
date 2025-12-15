@@ -1,2 +1,3 @@
 # Customer-Trends-Analytics-using-SQL-Python-Power-BI
-This end-to-end data analytics project focuses on understanding customer behavior, purchasing patterns, and business trends using SQL, Python, and Power BI. The goal is to transform raw customer datasets into meaningful insights that can help businesses make data-driven decisions.
+Customer shopping behavior analysis project using Python, PostgreSQL, SQL, and Power BI.
+The project includes data cleaning, feature engineering, database integration, SQL-based analysis, and interactive dashboard creation to uncover insights on revenue, discounts, customer demographics, purchasing patterns, and shipping preferences for data-driven business decision-making.
